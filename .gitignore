@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+.DS_Store
+dist/
+coverage/
+.idea/
+.vscode/
+*.swp
+Authentication/
+infor.txt/
+client/.next/
+client/node_modules/
